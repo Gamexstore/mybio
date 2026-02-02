@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Open in Browser | Game Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+
+<body>
+
+    <div class="particles"></div>
+
+    <div class="container">
+        <div class="glass-card">
+            <div class="icon-container">
+                <div class="icon-glow"></div>
+                <div class="main-icon">🚀</div>
+            </div>
+
+            <h1>Almost There!</h1>
+            <p class="subtitle">TikTok's browser doesn't support downloads. Please copy the link below.</p>
+
+            <div class="input-group">
+                <span class="url-text">gamexstore.github.io/my-game-store/</span>
+            </div>
+
+            <button id="copyBtn" class="action-btn">
+                <span id="copyIcon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </span>
+                <span id="btnText">Copy Link</span>
+            </button>
+
+            <div class="secondary-btns">
+                <button id="safariBtn" class="browser-btn safari">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+                    </svg>
+                    Safari
+                </button>
+                <button id="chromeBtn" class="browser-btn chrome">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <circle cx="12" cy="12" r="4" />
+                    </svg>
+                    Chrome
+                </button>
+            </div>
+
+            <div class="instruction-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <span>Click the <strong>Copy Link</strong> button above</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <span>Open <strong>Chrome</strong> or <strong>Safari</strong></span>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span>Paste and go to start downloading</span>
+                </div>
+            </div>
+
+            <div class="browsers">
+                <div class="browser-icon" title="Google Chrome">
+                    <!-- Simple Chrome SVG -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 0C18.6 0 24 5.4 24 12C24 18.6 18.6 24 12 24C5.4 24 0 18.6 0 12C0 5.4 5.4 0 12 0ZM12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22Z"
+                            fill="white" opacity="0.3" />
+                        <circle cx="12" cy="12" r="6" stroke="white" stroke-width="2" opacity="0.5" fill="none" />
+                    </svg>
+                </div>
+                <div class="browser-icon" title="Safari">
+                    <!-- Simple Safari SVG -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" fill="white"
+                            opacity="0.5" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
